@@ -1,4 +1,4 @@
-Meetups are fun, lot of learnings, new friends, interesting discussions etc ... Organising a meetup is fun as well but at times it gets hectic for organizer and casual laziness affects meetup impact. The write up covers list of guidelines for organizers. Following are pointers for meetups of kind talks, workshops and dev sprint.
+Meetups are fun, lot of learnings, new friends, interesting discussions etc ... Organising a meetup is fun but at times gets hectic for organizer and casual laziness affects meetup impact. The write up covers list of guidelines for organizers. Following are pointers for meetups of kind talks, workshops and dev sprint.
 
 ### Venue
 
