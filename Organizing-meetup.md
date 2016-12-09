@@ -2,7 +2,22 @@ Meetups are fun, lot of learnings, new friends, interesting discussions etc ... 
 
 ### Venue
 
-Venue is an important part of meetup. Talks requires different type of place and workshop, dev sprints requires setup. Meetups are becoming very popular and lot of meetup groups started to show up. It is harder to find a host and fixing the venue is the first priority. Fixing the venue 1 month before the event is good. Sometimes first host may turn down the option to host and second or third host may agree, so buffer helps.
+Venue is an important part of meetup and venue requirement changes depending on type of meetup. 
+
+- Talks:
+
+   A hall with ~50 seating capacity should be fine.
+
+- Workshops:
+
+   Generally attendance will be high. Venue should be able to accommodate ~80 people. Also, it is better if there are tables, power extensions.
+
+- Dev Sprints:
+
+  People will work in groups. Even if there is no big hall, small rooms to acommodate each group should be fine.
+
+
+Meetups are becoming very popular and lot of meetup groups started to show up. It is harder to find a host and fixing the venue is the first priority. Fixing the venue 1 month before the event is good. Sometimes first host may turn down the option to host and second or third host may agree, so buffer helps.
 
 ### Topic
 
